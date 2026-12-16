@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "steam-recent-history-price-proxy",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-16",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.05
+    }
+  },
+  "vars": {
+    "CACHE_TTL_SECONDS": "21600",
+    "ALLOWED_ORIGINS": "*"
+  }
+  // 必要 Secret：請勿寫在設定檔中，請執行 `npx wrangler secret put ITAD_API_KEY`
+  // 或在 Cloudflare Dashboard > Workers & Pages > Settings > Variables and Secrets 新增 ITAD_API_KEY
+}

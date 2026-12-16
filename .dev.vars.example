@@ -1,0 +1,2 @@
+# Copy to .dev.vars for local `npm run dev` testing (never commit .dev.vars)
+ITAD_API_KEY=your_isthereanydeal_api_key_here
